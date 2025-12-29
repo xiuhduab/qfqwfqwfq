@@ -1,0 +1,9 @@
+{
+  "accessToken": "aoaAAAAAGlSiW4PUp42AfVhbbrv-s2WGXhi-pPBRTkYVYUJqFHsgdpW15VpaZpJJeSgIDRE9zD7b4qqNmoyqUb9MEBkc0:MGUCMQCD94Hc7Wt0F3sHKt6bwzxiDa8Zv9QXvs9Q0ePYUHr7+b4J0L+EFswcErcZMiBv7WICMHCWSGjzwtt3/DXKk6BOZDJmQu5cSAlqRtbBQiEHhE/Wk4khgJiDnjH4pEbbkCngdQ",
+  "refreshToken": "aorAAAAAGnDCBo78wq1PnrlKq06iw2F2Mn5VKsczHlQKI0MZ2wC1d-pe6Sy97K_u37_xSsig0WJ5Tgm9gcMfmurGcBkc0:MGUCMQCq3u9hFIKwGSwzfYYYOmQpnN6it6AshDts23GbIhaX0mf4BPbVN0/nuxWB+DmQ974CMCI3SrzNM2CTU6zoTbSeIpY+qU2FdgQeAQZ1tz8bDLdic1sARsufkYDOY3hGqYSCww",
+  "expiresAt": "2025-12-29T14:00:17.670Z",
+  "clientIdHash": "e909a0580879b06ece1202964fbe9dda95ea4ce3",
+  "authMethod": "IdC",
+  "provider": "BuilderId",
+  "region": "us-east-1"
+}
